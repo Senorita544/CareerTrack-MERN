@@ -2,7 +2,8 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 
-const API = 'http://localhost:5000/api/applications';
+// API configuration for local development and deployment
+const API = `${import.meta.env.VITE_API_URL || 'http://localhost:5000'}/api/applications`;
 
 const emptyForm = {
   company: '',
